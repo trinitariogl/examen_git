@@ -2,3 +2,4 @@ Edge
 Chrome
 Eclipse
 Dbeaver
+GitHub
