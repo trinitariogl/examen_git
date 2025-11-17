@@ -1,2 +1,4 @@
 Edge
 Chrome
+Eclipse
+Dbeaver
